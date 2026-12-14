@@ -316,8 +316,6 @@ Web Mercator завышает длины примерно в `1 / cos(широт
 
 Подробно — в §4 пайплайна полигонов и в обзорах [OSRMRouter/osrm.md](../OSRMRouter/osrm.md), [GraphHopperRouter/graphhopper.md](../GraphHopperRouter/graphhopper.md), [OpenRouteServiceRouter/openrouteservice.md](../OpenRouteServiceRouter/openrouteservice.md) и [ValhallaRouter](../ValhallaRouter/). Строки BRouter и pgRouting предварительные.
 
-Подробно — в обзорах [OSRMRouter/osrm.md](../OSRMRouter/osrm.md), [GraphHopperRouter/graphhopper.md](../GraphHopperRouter/graphhopper.md) и [OpenRouteServiceRouter/openrouteservice.md](../OpenRouteServiceRouter/openrouteservice.md). Строки Valhalla, BRouter и pgRouting предварительные.
-
 ### 10.3. Что общее для обоих путей
 
 - **Один снимок OSM** (раздел 3.2) — иначе результаты разных инструментов несравнимы.
