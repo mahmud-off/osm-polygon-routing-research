@@ -1,0 +1,10 @@
+FROM eclipse-temurin:17-jdk-jammy AS build
+WORKDIR /src
+COPY source/ ./
+RUN sed -i 's/\r$//' gradlew && chmod +x gradlew && ./gradlew --no-daemon :brouter-server:fatJar
+
+FROM eclipse-temurin:17-jre-jammy
+WORKDIR /app
+COPY --from=build /src/brouter-server/build/libs/*-all.jar /app/brouter.jar
+RUN mkdir -p /segments4 /profiles2 /customprofiles /work
+EXPOSE 17777
