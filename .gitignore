@@ -3,3 +3,5 @@
 .vscode/
 
 *.yaml
+
+/knowledge-base/Routers/Valhalla/run/timezones.sqlite
